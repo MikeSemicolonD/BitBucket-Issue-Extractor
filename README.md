@@ -1,4 +1,4 @@
-# IssueExtractor
+# Bitbucket Issue Extractor
 
 Scrape every issue from a Bitbucket Cloud repository into local JSON files —
 including comments, change history, and attachment downloads. Useful when:
